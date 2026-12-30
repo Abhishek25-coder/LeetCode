@@ -3,13 +3,13 @@ class Solution {
         int n = nums.length;
         k = k%n;
 
-        //reverse array
+        //reverse complete array
         reverse(nums,0,n-1);
 
         //reverse first k elements
         reverse(nums,0,k-1);
         
-        //reverse complete array
+        //reverse remaining elements
         reverse(nums,k,n-1);
     }
     public void reverse(int[] nums, int start, int end){
